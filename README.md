@@ -58,6 +58,7 @@ acquisition details, checksums and open questions.
   Am2901 bit-slice microcode and a sine/lookup PROM. The
   [investigation](nokia/data-modem-2400-2400/analysis/) points to a V.26 ter-class
   duplex modem.
+- [Satellite receiver firmware 807-2401](unknown/satellite-807-2401/) with 6502-family code, MAC setup and pay-per-view menus.
 - [Probable Nokia MAC4-family satellite receiver, MAC 3.04](unknown/satellite-mac304-m27c2001/):
   banked 8051 firmware dated 1993-10-13, with ten-language resources, hidden
   service menus and an emulator harness. Exact model unconfirmed.
