@@ -80,7 +80,7 @@ acquisition details, checksums and open questions.
 
 ### Unidentified
 
-- [TVGA Low](unknown/tvga/): likely even-byte half of a 32 KiB Trident VGA BIOS.
+- [Trident TVGA BIOS C2.1](unknown/tvga/): complete 32 KiB VGA BIOS dated `12/03/90`, with Quadtel copyright.
 - [Mitsubishi M5L27128K](unknown/mitsubishi-m5l27128k/): likely Paradise VGA BIOS odd-byte half;
   no exact public match verified; metadata only, binary retained in the local acquisition session.
 

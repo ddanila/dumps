@@ -4,26 +4,56 @@
   "status": "preserved",
   "images": [
     {
+      "file": "tvga-high.bin",
+      "size": 16384,
+      "sha256": "2141baa218ca88cf20bb2ea7c5302093c16c694f3cba1e613cc57c6f8c48198a",
+      "sha1": "c70b84738dcdbeefcc11d33846f0d7287853a88a",
+      "crc32": "4e323ae2"
+    },
+    {
       "file": "tvga-low.bin",
       "size": 16384,
       "sha256": "b32d92e6461a3a14865286a9b868a3b202c26ed6771e1795683e007f5c6e4e0b",
       "sha1": "7176f529368e57c2834b523ab24f123560af600c",
       "crc32": "9c27fc42"
+    },
+    {
+      "file": "tvga.bin",
+      "size": 32768,
+      "sha256": "e34ce3f4cdbe90527c5d8ccff8fcc283f12b0c0b072e53560238c0ba5996d6c2",
+      "sha1": "8bdb480e63d5b4ade161e0e95ccf5cc5ace0297c",
+      "crc32": "a12308dd"
     }
   ],
   "details": {
     "date": "2026-12-12",
-    "session": "rom-programmers/sessions/tvga-low-27128-20261212-08",
     "programmer": "T48",
     "device": "27128",
-    "label": "TVGA Low",
-    "chip": 8,
     "profile": "27128@DIP28",
-    "verification": "Two matching 16384-byte reads, both pin tests passed",
-    "evidence": "evidence/session.json",
+    "verification": "Two identical 16384-byte reads per chip, all four contact checks passed",
     "comparison": {
       "url": "https://github.com/86Box/roms/tree/9c5bd18ffca82cefae0d9f7b9adf55d6b766448c",
-      "result": "No exact match in raw, even or odd byte streams"
+      "result": "Neither chip nor the reconstructed image matched raw, even or odd byte streams"
+    },
+    "chips": [
+      {
+        "chip": 8,
+        "label": "TVGA Low",
+        "session": "rom-programmers/sessions/tvga-low-27128-20261212-08",
+        "evidence": "evidence/session.json"
+      },
+      {
+        "chip": 9,
+        "label": "TVGA High",
+        "session": "rom-programmers/sessions/tvga-high-27128-20261212-09",
+        "evidence": "evidence/high/session.json"
+      }
+    ],
+    "reconstruction": {
+      "file": "tvga.bin",
+      "even": "tvga-low.bin",
+      "odd": "tvga-high.bin",
+      "sum_mod_256": 0
     }
   }
 }
