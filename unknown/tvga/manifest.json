@@ -1,0 +1,29 @@
+{
+  "schema": "dumps-manifest/1",
+  "title": "TVGA Low — Trident VGA BIOS",
+  "status": "preserved",
+  "images": [
+    {
+      "file": "tvga-low.bin",
+      "size": 16384,
+      "sha256": "b32d92e6461a3a14865286a9b868a3b202c26ed6771e1795683e007f5c6e4e0b",
+      "sha1": "7176f529368e57c2834b523ab24f123560af600c",
+      "crc32": "9c27fc42"
+    }
+  ],
+  "details": {
+    "date": "2026-12-12",
+    "session": "rom-programmers/sessions/tvga-low-27128-20261212-08",
+    "programmer": "T48",
+    "device": "27128",
+    "label": "TVGA Low",
+    "chip": 8,
+    "profile": "27128@DIP28",
+    "verification": "Two matching 16384-byte reads, both pin tests passed",
+    "evidence": "evidence/session.json",
+    "comparison": {
+      "url": "https://github.com/86Box/roms/tree/9c5bd18ffca82cefae0d9f7b9adf55d6b766448c",
+      "result": "No exact match in raw, even or odd byte streams"
+    }
+  }
+}
