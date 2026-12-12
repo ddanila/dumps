@@ -97,6 +97,7 @@ acquisition details, checksums and open questions.
 - [K573RF5 set 41-44](unknown/k573rf5-set-41-44/): 8080-compatible
   instrumentation firmware with a GPIB-style interface.
 - [Unidentified 8080-compatible firmware](unknown/8080-3cc2f3fd/) with apparent base address 2000h.
+- [Unidentified 8080-compatible firmware](unknown/8080-47eb955a/) with apparent base address A000h.
 
 ## Rights
 
