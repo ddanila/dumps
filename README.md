@@ -98,6 +98,7 @@ acquisition details, checksums and open questions.
   instrumentation firmware with a GPIB-style interface.
 - [Unidentified 8080-compatible firmware](unknown/8080-3cc2f3fd/) with apparent base address 2000h.
 - [Unidentified 8080-compatible firmware](unknown/8080-47eb955a/) with apparent base address A000h.
+- [Unidentified 2716 firmware](unknown/2716-9f8dd6f0/) with apparent 6800-family code.
 
 ## Rights
 

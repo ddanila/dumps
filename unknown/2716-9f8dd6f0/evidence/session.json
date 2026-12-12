@@ -1,0 +1,103 @@
+{
+  "all_ff": false,
+  "artifacts": {
+    "read-1.bin": {
+      "sha256": "3fa917409af72acbdb66422dbbdbb9d1771816b3ff6464c1dc6241312bb7f0a7",
+      "size": 2048
+    },
+    "read-1.log": {
+      "sha256": "3440b4df92cd49628e3495f885ac29fe2dc85c91be8299c58d2ebf3eb8d663bd",
+      "size": 105
+    },
+    "read-2.bin": {
+      "sha256": "3fa917409af72acbdb66422dbbdbb9d1771816b3ff6464c1dc6241312bb7f0a7",
+      "size": 2048
+    },
+    "read-2.log": {
+      "sha256": "ab3c0cab629a5cffef7661d18b84ca23605fabd80a3408c92585701709742c24",
+      "size": 105
+    },
+    "readback.bin": {
+      "sha256": "3fa917409af72acbdb66422dbbdbb9d1771816b3ff6464c1dc6241312bb7f0a7",
+      "size": 2048
+    }
+  },
+  "comparison": "two matching fresh reads",
+  "experimental": true,
+  "finished_utc": "2026-12-12T11:21:07.330877+00:00",
+  "request": {
+    "action": "read",
+    "config": {
+      "program_vpp": 25,
+      "rf2": "/home/ddanila/fun/rom-programmers/.tools/minipro/rf2-direct",
+      "serial": "6MNNWV7B0LLRDYCAA5PF5744",
+      "sha256": {
+        "rf2": "1a58500032ae602bb531650a393d7e9715be1fe34ee9971c3bec7b10aafc4965"
+      },
+      "source_revision": "0841ac8b658db74ec9c59070217a0c44fdaba629"
+    },
+    "image": null,
+    "profile": "t48-2716-read",
+    "profile_definition": {
+      "backend": "t48",
+      "experimental": true,
+      "program": false,
+      "read_command": null,
+      "setup": "Standard single-supply M2716 DIP24 placement per T48 diagram. Explicit pin-control read: VCC and read VPP at 5 V; no programming pulses. Does not apply to three-supply TMS2716.",
+      "size": 2048,
+      "voltage": null
+    },
+    "setup_confirmed": false,
+    "tools": {
+      "rf2": {
+        "path": "/home/ddanila/fun/rom-programmers/.tools/minipro/rf2-direct",
+        "sha256": "1a58500032ae602bb531650a393d7e9715be1fe34ee9971c3bec7b10aafc4965"
+      }
+    },
+    "version": "0.1.0",
+    "workflow_sha256": "2dde40b6fe7b74baf5becdcc023db16ffc0110fa1e756ffbb786710725fdf5bc"
+  },
+  "result_sha256": "3fa917409af72acbdb66422dbbdbb9d1771816b3ff6464c1dc6241312bb7f0a7",
+  "schema": 1,
+  "shutdown": "reported-off",
+  "started_utc": "2026-12-12T11:21:05.016568+00:00",
+  "status": "verified",
+  "steps": [
+    {
+      "command": [
+        "/home/ddanila/fun/rom-programmers/.tools/minipro/rf2-direct",
+        "--serial",
+        "6MNNWV7B0LLRDYCAA5PF5744",
+        "read",
+        "/home/ddanila/fun/rom-programmers/sessions/2716-20261212-06/read-1.bin"
+      ],
+      "cwd": "None",
+      "exit_code": 0,
+      "log": "read-1.log",
+      "name": "read-1",
+      "outputs": {
+        "read-1.bin": "3fa917409af72acbdb66422dbbdbb9d1771816b3ff6464c1dc6241312bb7f0a7",
+        "read-1.log": "3440b4df92cd49628e3495f885ac29fe2dc85c91be8299c58d2ebf3eb8d663bd"
+      },
+      "status": "complete"
+    },
+    {
+      "command": [
+        "/home/ddanila/fun/rom-programmers/.tools/minipro/rf2-direct",
+        "--serial",
+        "6MNNWV7B0LLRDYCAA5PF5744",
+        "read",
+        "/home/ddanila/fun/rom-programmers/sessions/2716-20261212-06/read-2.bin"
+      ],
+      "cwd": "None",
+      "exit_code": 0,
+      "log": "read-2.log",
+      "name": "read-2",
+      "outputs": {
+        "read-2.bin": "3fa917409af72acbdb66422dbbdbb9d1771816b3ff6464c1dc6241312bb7f0a7",
+        "read-2.log": "ab3c0cab629a5cffef7661d18b84ca23605fabd80a3408c92585701709742c24"
+      },
+      "status": "complete"
+    }
+  ]
+}
