@@ -98,8 +98,8 @@ acquisition details, checksums and open questions.
   Robotron.
 - [K573RF5 set 41-44](unknown/k573rf5-set-41-44/): 8080-compatible
   instrumentation firmware with a GPIB-style interface.
-- [Unidentified 8080-compatible firmware](unknown/8080-3cc2f3fd/) with apparent base address 2000h.
-- [Unidentified 8080-compatible firmware](unknown/8080-47eb955a/) with apparent base address A000h.
+- [СМ6337 / СМ6337.02 printer firmware](unknown/8080-3cc2f3fd/) with a Russian switch report and [analysis](analysis/20261212-8080/).
+- [Possible telephone equipment firmware](unknown/8080-47eb955a/) with service codes and a 27-state [dispatcher](analysis/20261212-8080/).
 - [Unidentified 2716 firmware](unknown/2716-9f8dd6f0/) with apparent 6800-family code.
 
 ## Rights

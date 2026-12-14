@@ -1,7 +1,8 @@
 # Unidentified 8080-compatible firmware (47eb955a)
 
-This 8 KiB image contains 8080-compatible code and a table of little-endian
-addresses starting at offset 024Bh. The originating device is unknown.
+This 8 KiB 8080-compatible image contains a state machine, service codes
+and the messages `OCCUPIED` and `--FULL--`. Telephone equipment is plausible.
+See the [dispatcher and message analysis](../../analysis/20261212-8080/).
 
 The first 587 bytes are FF. The table includes A87Dh and A881h, which
 correspond to adjacent routines at offsets 087Dh and 0881h if the image

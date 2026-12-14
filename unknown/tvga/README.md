@@ -14,6 +14,17 @@ The header begins with `55 AA 40`, specifying 64 blocks of 512 bytes.
 The byte sum over the declared 32 KiB is zero modulo 256. The combined
 CRC32 is `A12308DD`.
 
+## Initialization and fonts
+
+The entry at 0003h jumps to 004Dh and then 10C5h. The initializer saves
+registers, compares CS with C000h and E000h and skips three writes to
+CS-relative locations for either segment. The font selector at 1852h–1886h
+loads BX with offsets 48F0h, 50F0h or 6000h. These point to 256-glyph
+8×8, 8×14 and 8×16 bitmap fonts respectively. The banner begins at 785Bh.
+The header also contains `740007zx` at 0005h. Its meaning is unresolved.
+
+[Reproduce the byte checks](../../analysis/20261212-other/check.py).
+
 ## Acquisition
 
 On 2026-12-12 the owner identified chips 8 and 9 as 27128 EPROMs,

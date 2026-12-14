@@ -1,9 +1,9 @@
-# Unidentified 8080-compatible firmware (3cc2f3fd)
+# СМ6337 / СМ6337.02 printer firmware (3cc2f3fd)
 
-This 8 KiB image contains 8080-compatible code. The originating device and
-chip markings are unknown. Calls to 2066h and 206Dh line up with routines at
-offsets 0066h and 006Dh, suggesting a load address of 2000h. The code
-frequently accesses memory around 7400h.
+This 8 KiB 8080-compatible ROM builds a Russian **СМ6337 / СМ6337.02**
+printer switch report. The physical variant and chip markings are unknown.
+Calls to 2066h and 206Dh align with offsets 0066h and 006Dh, placing the
+image at 2000h. See the [report reconstruction](../../analysis/20261212-8080/).
 
 ## Acquisition
 
