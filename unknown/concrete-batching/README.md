@@ -1,8 +1,8 @@
 # Concrete batching system ROMs
 
-Two loose 27256 EPROMs contain German and Estonian menu text for what appears
-to be a concrete batching plant. Their shared vocabulary suggests a related system. Their
-manufacturer, model and physical board assignments are unknown.
+Three loose 27256 EPROMs from the same batch contain German and Estonian
+screens for what appears to be a concrete batching plant. The manufacturer,
+model and physical board assignments are unknown.
 
 ## Chip 1 (bf61d792.bin)
 
@@ -22,6 +22,14 @@ A production report at `0x526B` uses German `REZEPT` alongside Estonian
 refer to cement from a recipe and an overloaded vehicle. A delivery
 note at `0x5F2E` records whether plasticizer was added on site or at
 the plant.
+
+## Chip 3 (fe1adebf.bin)
+
+The mixer screen at `0x01E0` reads `M I K S E R     O F F`. The four
+labels that follow are `W1 LISAAINE`, `W2 ZEMENT`, `W3 VESI` and
+`W4  KEEMIA`. The headings at `0x059E` and `0x0622` pair `REZEPT`
+with `HULK`, as in chip 2's production report. The last non-FF byte
+is at `0x7E75`.
 
 ## Comparison
 
@@ -43,3 +51,9 @@ failed on pins 1, 5, 8, 12 and 16. After reseating, both pin tests passed
 and two reads with `M27256@DIP28 -x -z` matched byte for byte. The same
 T48 firmware warnings appeared. Files prefixed with `chip2-` document
 the successful reads. No electronic ID was requested for chip 2.
+
+The owner identified chip 3 as another 27256 from the same batch.
+Two initial contact tests failed on pins 5 and 12. After reseating,
+both pin tests passed and the T48 returned two identical 32 KiB images
+using `M27256@DIP28 -x -z` with ID probing disabled. The same firmware
+warnings appeared. The successful reads are in `evidence/chip3-*`.

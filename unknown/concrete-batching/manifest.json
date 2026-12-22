@@ -1,6 +1,6 @@
 {
   "schema": "dumps-manifest/1",
-  "title": "Concrete batching system display data",
+  "title": "Concrete batching system ROMs",
   "status": "preserved",
   "images": [
     {
@@ -16,6 +16,13 @@
       "sha256": "14bf30924ef2a8a4a28fc4403a9d05dd8aa4070055cb0f035d5fd2fb3d681fc5",
       "sha1": "bec77892cdf2468677d306611094aa1d0761bb94",
       "crc32": "bf61d792"
+    },
+    {
+      "file": "fe1adebf.bin",
+      "size": 32768,
+      "sha256": "3316927c41daba8166dddaf471a43e29f26c38599f95d93a6a3685e3b6a52707",
+      "sha1": "075a6bf21fba272811842af0a8ac1b72b3bc5e39",
+      "crc32": "fe1adebf"
     }
   ],
   "details": {
@@ -48,6 +55,21 @@
           8,
           12,
           16
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "session": "rom-programmers/sessions/unknown-27256-20261222-reseat-03",
+        "programmer": "T48",
+        "device": "Owner-reported 27256, chip 3, same batch as chips 1 and 2",
+        "profile": "M27256@DIP28",
+        "verification": "Two matching 32768-byte reads, both pin tests passed",
+        "evidence": "evidence/chip3-session.json",
+        "reader_sha256": "68285769e8ad91ed0670680892eaf4b675b2af76b90b56a18ab21ee17b29be99",
+        "file": "fe1adebf.bin",
+        "initial_contact_failures": [
+          5,
+          12
         ]
       }
     ]
