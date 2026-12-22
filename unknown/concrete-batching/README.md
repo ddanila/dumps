@@ -1,6 +1,6 @@
 # Concrete batching system ROMs
 
-Five loose 27256 EPROMs from the same batch contain German and Estonian
+Five of six loose 27256 EPROMs from one batch contain German and Estonian
 screens for what appears to be a concrete batching plant. The manufacturer,
 model and physical board assignments are unknown.
 
@@ -89,3 +89,11 @@ Those captures remain in local sessions. After another reseat, both T48
 reads with `M27256@DIP28 -x -z` passed contact tests and matched byte
 for byte. The same firmware warnings appeared. The archived image is
 an unmodified copy of the first matching read. See `evidence/chip5-*`.
+
+The owner reported corrosion on the legs of chips with contact problems.
+Chip 6 from the same batch appears blank. Three T48 reads with
+`M27256@DIP28` before cleaning and three after cleaning and reseating
+returned only FF. Three additional reads with `M27C256B@DIP28` gave the
+same result. All nine pin tests passed with ID probing disabled. This
+does not rule out a chip fault. The 32 KiB captures and logs remain in
+local sessions listed in the manifest.
