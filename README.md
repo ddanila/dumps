@@ -77,6 +77,7 @@ acquisition details, checksums and open questions.
   and [deep analysis](landis-gyr/unigyr-pru-ac/analysis/).
 - [Diversa Aquarius 2000 Q-meter](diversa/aquarius-2000/)
 - [Norma Systems VMD-4 v1.1](norma-systems/vmd-4/27c512/): firmware 1.01.
+- [Concrete batching system](unknown/concrete-batching/) with German and Estonian recipe and dosing screens.
 
 ### Unidentified
 
