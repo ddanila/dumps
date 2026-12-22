@@ -1,6 +1,6 @@
 # Concrete batching system ROMs
 
-Three loose 27256 EPROMs from the same batch contain German and Estonian
+Four loose 27256 EPROMs from the same batch contain German and Estonian
 screens for what appears to be a concrete batching plant. The manufacturer,
 model and physical board assignments are unknown.
 
@@ -31,6 +31,17 @@ labels that follow are `W1 LISAAINE`, `W2 ZEMENT`, `W3 VESI` and
 with `HULK`, as in chip 2's production report. The last non-FF byte
 is at `0x7E75`.
 
+## Chip 4 (0e94bff4.bin)
+
+This appears to be a variant of chip 1. The images differ at 581 offsets
+from `0x035B` through `0x568E`. At 577 of those offsets both bytes are
+printable ASCII. The exceptions are `0x19B4–0x19B5` and `0x1EAC–0x1EAD`.
+Both images have the same FF tail beginning at `0x56D0`.
+
+The language changes go both ways. Where chip 1 has `BETOONISORT`,
+chip 4 has `BETONSORTE`. Near `0x1CA9`, chip 1 uses `ZEILE` for six
+numbered rows and chip 4 uses `RIDA`. The revision order is unknown.
+
 ## Comparison
 
 No match surfaced in the local MAME source and software lists or web
@@ -57,3 +68,8 @@ Two initial contact tests failed on pins 5 and 12. After reseating,
 both pin tests passed and the T48 returned two identical 32 KiB images
 using `M27256@DIP28 -x -z` with ID probing disabled. The same firmware
 warnings appeared. The successful reads are in `evidence/chip3-*`.
+
+The owner identified chip 4 as a 27256 from the same batch. Both
+T48 reads with `M27256@DIP28 -x -z` passed the pin test and returned
+identical 32 KiB images. ID probing was disabled. The same firmware
+warnings appeared. See `evidence/chip4-*` for both reads.
