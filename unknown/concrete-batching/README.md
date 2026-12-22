@@ -1,8 +1,10 @@
 # Concrete batching system ROMs
 
 Five of six loose 27256 EPROMs from one batch contain German and Estonian
-screens for what appears to be a concrete batching plant. The manufacturer,
-model and physical board assignments are unknown.
+screens and code for a concrete batching plant. The strongest lead is a
+Dorner PDS 8 or PDS 80 controller. The exact model and board assignments
+remain unknown. See the [identification and code analysis](analysis/) for
+the PDS references, likely 8085 processor and address alignment issues.
 
 ## Chip 1 (bf61d792.bin)
 
