@@ -6,6 +6,9 @@ Dorner PDS 8 or PDS 80 controller. The exact model and board assignments
 remain unknown. See the [identification and code analysis](analysis/) for
 the PDS references, likely 8085 processor and address alignment issues.
 
+See the [English translation index](analysis/english/) for the original
+German and Estonian text, translations and offsets across all five images.
+
 ## Chip 1 (bf61d792.bin)
 
 - At `0x03F3` the screen headings group silo assignments, dosing and
