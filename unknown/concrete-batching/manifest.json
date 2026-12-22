@@ -4,6 +4,13 @@
   "status": "preserved",
   "images": [
     {
+      "file": "ad9c9c40.bin",
+      "size": 32768,
+      "sha256": "df5a25fcc5756e2b2a09b636dcaae6571768d1ef71ebf79262f1fb1c3dba3c43",
+      "sha1": "9bc93817d9e99dd6ce3c89cdd6e9873a4bc97481",
+      "crc32": "ad9c9c40"
+    },
+    {
       "file": "bf61d792.bin",
       "size": 32768,
       "sha256": "14bf30924ef2a8a4a28fc4403a9d05dd8aa4070055cb0f035d5fd2fb3d681fc5",
@@ -12,14 +19,37 @@
     }
   ],
   "details": {
-    "date": "2026-12-22",
-    "session": "rom-programmers/sessions/unknown-27256-20261222-01",
-    "programmer": "T48",
-    "device": "Owner-reported 27256, chip 1, unknown source",
-    "observed_id": "0x208D",
-    "profile": "M27C256B@DIP28",
-    "verification": "Two matching 32768-byte reads, both pin tests passed",
-    "evidence": "evidence/session.json",
-    "reader_sha256": "68285769e8ad91ed0670680892eaf4b675b2af76b90b56a18ab21ee17b29be99"
+    "chips": [
+      {
+        "date": "2026-12-22",
+        "session": "rom-programmers/sessions/unknown-27256-20261222-01",
+        "programmer": "T48",
+        "device": "Owner-reported 27256, chip 1, unknown source",
+        "observed_id": "0x208D",
+        "profile": "M27C256B@DIP28",
+        "verification": "Two matching 32768-byte reads, both pin tests passed",
+        "evidence": "evidence/session.json",
+        "reader_sha256": "68285769e8ad91ed0670680892eaf4b675b2af76b90b56a18ab21ee17b29be99",
+        "file": "bf61d792.bin"
+      },
+      {
+        "date": "2026-12-22",
+        "session": "rom-programmers/sessions/unknown-27256-20261222-reseat-02",
+        "programmer": "T48",
+        "device": "Owner-reported 27256, chip 2, unknown source",
+        "profile": "M27256@DIP28",
+        "verification": "Two matching 32768-byte reads, both pin tests passed",
+        "evidence": "evidence/chip2-session.json",
+        "reader_sha256": "68285769e8ad91ed0670680892eaf4b675b2af76b90b56a18ab21ee17b29be99",
+        "file": "ad9c9c40.bin",
+        "initial_contact_failures": [
+          1,
+          5,
+          8,
+          12,
+          16
+        ]
+      }
+    ]
   }
 }

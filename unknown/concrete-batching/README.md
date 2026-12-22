@@ -1,9 +1,10 @@
-# Concrete batching system display data
+# Concrete batching system ROMs
 
-This loose EPROM contains German and Estonian menu text for what appears
-to be a concrete batching plant. The manufacturer and model are unknown.
+Two loose 27256 EPROMs contain German and Estonian menu text for what appears
+to be a concrete batching plant. Their shared vocabulary suggests a related system. Their
+manufacturer, model and physical board assignments are unknown.
 
-## Contents
+## Chip 1 (bf61d792.bin)
 
 - At `0x03F3` the screen headings group silo assignments, dosing and
   chemical additives. A batch report appears at `0x054E`.
@@ -13,6 +14,17 @@ to be a concrete batching plant. The manufacturer and model are unknown.
   and water corrections, using both `VESI` and `WASSER`.
 
 The final non-FF byte is at `0x56CF`. The image retains the entire FF tail.
+
+## Chip 2 (ad9c9c40.bin)
+
+A production report at `0x526B` uses German `REZEPT` alongside Estonian
+`HULK` (quantity) in cubic metres. The messages at `0x5DBF` and `0x5DFF`
+refer to cement from a recipe and an overloaded vehicle. A delivery
+note at `0x5F2E` records whether plasticizer was added on site or at
+the plant.
+
+## Comparison
+
 No match surfaced in the local MAME source and software lists or web
 searches for the image hashes and distinctive text.
 
@@ -24,4 +36,10 @@ An initial MiniPro ID query with the M27256 profile returned `0x208D`
 used `M27C256B@DIP28 -x -z` with ID checking disabled. Both passed
 the pin test and returned identical 32 KiB images. The reader warned
 that T48 support was incomplete and firmware 00.1.03 was older than
-expected. The logs and session record cover the two data reads.
+expected. The logs and session record cover the two data reads of chip 1.
+
+The owner also identified chip 2 as a 27256. Two initial contact tests
+failed on pins 1, 5, 8, 12 and 16. After reseating, both pin tests passed
+and two reads with `M27256@DIP28 -x -z` matched byte for byte. The same
+T48 firmware warnings appeared. Files prefixed with `chip2-` document
+the successful reads. No electronic ID was requested for chip 2.
