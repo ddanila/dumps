@@ -4,6 +4,13 @@
   "status": "preserved",
   "images": [
     {
+      "file": "0336a5d9.bin",
+      "size": 32768,
+      "sha256": "693cde9bf1bfe18c00ddd578101d6c0f4804b5d3276df7a9e9fc9b826e17dc0a",
+      "sha1": "7df53cfe1d97319ced0a1deae6d86f1482d3e24a",
+      "crc32": "0336a5d9"
+    },
+    {
       "file": "0e94bff4.bin",
       "size": 32768,
       "sha256": "217eccdd7aad59989f8568f40f2316a118ff21fbae2c11ab38263acf2b5653ab",
@@ -89,6 +96,27 @@
         "session": "rom-programmers/sessions/unknown-27256-20261222-04",
         "evidence": "evidence/chip4-session.json",
         "reader_sha256": "68285769e8ad91ed0670680892eaf4b675b2af76b90b56a18ab21ee17b29be99"
+      },
+      {
+        "date": "2026-12-22",
+        "programmer": "T48",
+        "profile": "M27256@DIP28",
+        "verification": "Two matching 32768-byte reads, both pin tests passed",
+        "file": "0336a5d9.bin",
+        "device": "Owner-reported 27256, chip 5, same batch as chips 1 through 4",
+        "session": "rom-programmers/sessions/unknown-27256-20261222-reseat3-05",
+        "evidence": "evidence/chip5-session.json",
+        "reader_sha256": "68285769e8ad91ed0670680892eaf4b675b2af76b90b56a18ab21ee17b29be99",
+        "initial_contact_failures": [
+          5,
+          5,
+          8,
+          8
+        ],
+        "unstable_sessions": [
+          "rom-programmers/sessions/unknown-27256-20261222-reseat2-05",
+          "rom-programmers/sessions/unknown-27256-20261222-check-05"
+        ]
       }
     ]
   }
